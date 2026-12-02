@@ -4,7 +4,7 @@
 
 A data-driven consulting project analyzing the **Italian restaurant landscape in Manhattan** to develop a go-to-market strategy for an Italian food company launching its first flagship store in New York City.
 
-This project was completed as part of a **university consulting course at LUISS Guido Carli** (Master's in Data Science and Management), in collaboration with a team of 6 students.
+This project was completed as part of a **university consulting course at LUISS Guido Carli** (Master's in Data Science and Management) by a team of 6 students. The business case was provided by **Accenture**, and we presented our final recommendations to the Accenture team.
 
 ## Business Challenge
 
@@ -46,13 +46,23 @@ An Italian food company — known for pre-cooked meals, cured meats, and bread �
 
 ```
 ├── data/
-│   └── nyc_italian_restaurants.csv    # Dataset: 172 Italian restaurants in Manhattan
+│   ├── nyc_italian_restaurants.csv      # 172 Italian restaurants in Manhattan (Zagat scores, price)
+│   └── nyc_neighborhoods.geojson        # Manhattan neighborhood boundaries
 ├── notebooks/
-│   ├── 01_market_analysis.ipynb       # EDA, segmentation, regression analysis
-│   └── 02_geospatial_analysis.ipynb   # Mapping & neighborhood analysis
+│   ├── 01_market_analysis.ipynb         # EDA, segmentation, regression analysis
+│   └── 02_geospatial_analysis.ipynb     # Mapping & neighborhood analysis
 ├── docs/
-│   └── presentation.pdf               # Final consulting deck (30+ slides)
+│   ├── presentation.pdf                 # Final consulting deck
+│   └── manhattan_restaurants_map.html   # Interactive folium map (download and open in a browser)
+├── requirements.txt
 └── README.md
+```
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/
 ```
 
 ## Key Findings
@@ -64,7 +74,7 @@ An Italian food company — known for pre-cooked meals, cured meats, and bread �
 
 ## Team
 
-University group project — LUISS Guido Carli, Master's in Data Science and Management (2025)
+University group project (6 students) — LUISS Guido Carli, Master's in Data Science and Management (2025). Business case by Accenture; final presentation delivered to Accenture.
 
 ## License
 
